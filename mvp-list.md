@@ -12,7 +12,8 @@
 ### 3. Notes
 + Only logged in users can create `Notes`
 + Only logged in users can delete existing `Notes`
-+ `Notes` must have a title and body filled
++ `Notes` must have a title filled
++ body can be empty
 + `Notes` must belongs to one `Notebook`
 
 
