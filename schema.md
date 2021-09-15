@@ -1,4 +1,4 @@
-|     Column      |   Data Type   |        Details            |
+|Column|Data Type| Details |
 | :-------------  |:-------------:|  :-------------------:    |
 |       `id`      |    integer    | not null, **primary key** |
 |    `username`   |     string    | not null, indexed, unique |
