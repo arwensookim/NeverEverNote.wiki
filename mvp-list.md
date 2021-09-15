@@ -4,7 +4,7 @@
 
 
 ### 2. New account creation, login, and guest/demo login
-* + New user can `sign up`
++ New user can `sign up`
 + Returning users can `log in` and `log out`
 + Users can use a `demo log in` to try thie site
 
