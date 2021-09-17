@@ -41,3 +41,13 @@
 |  `updated_at`   |    datetime   |         not null          |
 - index on `user_id`
 - `user_id` references the `user`
+
+
+<br/>
+
+### **`TAGS`**
+|      Column     |   Data Type   |          Details          |
+|  -------------  |:-------------:|  :-------------------:    |
+|  `id`           |    integer    | not null, **primary key** |
+|  `created_at`   |    datetime   |         not null          |
+|  `updated_at`   |    datetime   |         not null          |
