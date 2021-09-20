@@ -15,43 +15,43 @@
                 id: 1,
                 title: 'my catchphrase',
                 body: 'To infinity and beyond!',
-                user_id: 2,
-                notebook_id: 4
+                userId: 2,
+                notebookId: 4
             },
             2: {
                 id: 2,
                 title: 'snake',
                 body: "there's a snake in my boot!",
-                user_id: 1,
-                notebook_id: 1
+                userId: 1,
+                notebookId: 1
             },
             3: {
                 id: 3,
                 title: 'favorite',
                 body: "You're my favorite deputy.",
-                user_id: 1,
-                notebook_id: 1
+                userId: 1,
+                notebookId: 1
             },
             4: {
                 id: 4,
                 title: 'saved',
                 body: "Woody once risked his life to save me. I couldn't call myself his friend if I weren't willing to do the same.",
-                user_id: 2,
-                notebook_id: 5
+                userId: 2,
+                notebookId: 5
             },
             5: {
                 id: 5,
                 title: 'I am real',
                 body: "So, who's the realy Buzz?",
-                user_id: 1,
-                notebook_id: 2
+                userId: 1,
+                notebookId: 2
             },
             6: {
                 id: 6,
                 title: 'music',
                 body: "Quiet, musical hog!",
-                user_id: 2, 
-                notebook_id: 6
+                userId: 2, 
+                notebookId: 6
             }
         },
         notebooks:{
