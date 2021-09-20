@@ -1,1 +1,86 @@
  
+{
+    entities: {
+        user:{
+            1: {
+                id: 1,
+                username: 'woody',
+            },
+            2: {
+                id: 2,
+                username: 'buzzlight'
+            }
+        },
+        notes:{
+            1: {
+                id: 1,
+                title: 'my catchphrase',
+                body: 'To infinity and beyond!',
+                userId: 2,
+                notebookId: 4
+            },
+            2: {
+                id: 2,
+                title: 'snake',
+                body: "there's a snake in my boot!",
+                userId: 1,
+                notebookId: 1
+            },
+            3: {
+                id: 3,
+                title: 'favorite',
+                body: "You're my favorite deputy.",
+                userId: 1,
+                notebookId: 1
+            },
+            4: {
+                id: 4,
+                title: 'saved',
+                body: "Woody once risked his life to save me. I couldn't call myself his friend if I weren't willing to do the same.",
+                userId: 2,
+                notebookId: 5
+            },
+            5: {
+                id: 5,
+                title: 'I am real',
+                body: "So, who's the realy Buzz?",
+                userId: 1,
+                notebookId: 2
+            },
+            6: {
+                id: 6,
+                title: 'music',
+                body: "Quiet, musical hog!",
+                userId: 2, 
+                notebookId: 6
+            }
+        },
+        notebooks:{
+            1: {
+                id: 1,
+                title: "Woody's quote",
+                userId: 1
+            },
+            2: {
+                id: 2,
+                title: "Buzz's quote",
+                userId: 2
+            }
+        },
+        tags:{
+            1: {
+                id: 1,
+                title: 'toystory 1'       
+            },
+            2: {
+                id: 2,
+                title: 'toystory 2'  
+            },
+            3: {
+                id: 3,
+                title: 'toystory 3'  
+            }
+        }
+    }
+}
+
