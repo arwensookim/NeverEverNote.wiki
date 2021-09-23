@@ -3,7 +3,6 @@
 ## HTML
 - `GET /` `StaticPagesController#root`
 <br/>
-<br/>
 
 ## API Endpoints
 ### **`users`**
