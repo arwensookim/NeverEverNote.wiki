@@ -49,7 +49,7 @@
 |      Column     |   Data Type   |          Details          |
 |  -------------  |:-------------:|  :-------------------:    |
 |  `id`           |    integer    | not null, **primary key** |
-|  `title`        |     string    | not null                  |
+|  `name`        |     string    | not null                  |
 | `note_id`       | integer       | not null, indexed, **foreign_key** |
 |  `created_at`   |    datetime   |         not null          |
 |  `updated_at`   |    datetime   |         not null          |
