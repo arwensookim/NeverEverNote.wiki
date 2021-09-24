@@ -81,6 +81,13 @@
                 title: 'toystory 3'  
             }
         }
+    },
+    session: { currentUserId: 1},
+    errors: {
+        login: ["Invalid username/password. Please try again."],
+        notes: ["Note Title cannot be blank"],
+        notebooks: ["Notebook title cannot be blank"],
+        tags: ["Tag name can't be blank"]
     }
 }
 
