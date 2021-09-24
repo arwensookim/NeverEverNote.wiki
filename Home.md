@@ -2,6 +2,7 @@ Welcome to the NeverEverNote wiki!
 
 # NeverEverNote Proposal
 
+[NeverEverNote Live](https://neverevernote.herokuapp.com/)
 
 + [MVP List](https://github.com/arwensookim/NeverEverNote/wiki/mvp-list) 
 + [Database Schema](https://github.com/arwensookim/NeverEverNote/wiki/schema)
