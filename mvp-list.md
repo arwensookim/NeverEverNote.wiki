@@ -3,19 +3,19 @@
 ### 1. Hosting on Heroku
 
 
-### 2. New account creation, login, and guest/demo login (09/27/2021, 3 days)
+### 2. New account creation, login, and guest/demo login (09/28/2021, 3 days)
 + New user can `sign up`
 + Returning users can `log in` and `log out`
 + Users can use a `demo log in` to try the site
 
 
-### 3. Notes (09/30/2021, 3 days)
+### 3. Notes (10/1/2021, 2 days)
 + Only logged in users can create Notes
 + Only logged in users can delete existing Notes
 
 
 
-### 4. Notebooks (10/03/2021, 3 days)
+### 4. Notebooks (10/03/2021, 2 days)
 + Only logged in users can create Notebooks
 + Only logged in users can delete Notebooks
 
