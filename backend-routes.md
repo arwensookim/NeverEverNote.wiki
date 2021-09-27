@@ -6,7 +6,7 @@
 
 ## API Endpoints
 ### **`users`**
-- `GET /api/users` - returns the user information of displayed chirps and for the User Search Feature
+- `GET /api/users` - shows sign up form 
 - `POST /api/users` - Sign up
 
 
