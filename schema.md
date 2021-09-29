@@ -22,7 +22,6 @@
 |   `body`        |     text      |                           |
 | `user_id`     | integer       | not null, indexed, **foreign_key** |
 | `notebook_id`   | integer       | not null, indexed, **foreign_key** |
-| `tag_id`        | integer       | indexed, **foreign_key** |
 |  `created_at`   |    datetime   |         not null          |
 |  `updated_at`   |    datetime   |         not null          |
 -  index on `user_id, notebook_id`
